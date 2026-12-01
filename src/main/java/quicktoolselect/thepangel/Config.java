@@ -16,7 +16,7 @@ import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 //? 1.20.1 {
-//import net.minecraft.resources.ResourceLocation;
+//import net.minecraft.resources.Identifier;
 //?}
 
 
@@ -32,7 +32,7 @@ public class Config {
             //? > 1.20.1 {
             .id(Identifier.fromNamespaceAndPath("quicktoolselect", "qts_config"))
             //?} else {
-            //.id(new ResourceLocation("quicktoolselect", "qts_config"))
+            //.id(new Identifier("quicktoolselect", "qts_config"))
 
             //?}
             .serializer(config -> GsonConfigSerializerBuilder.create(config)

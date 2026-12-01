@@ -4,7 +4,7 @@ plugins {
 }
 
 
-stonecutter active "26.2"
+stonecutter active "26.3"
 
 // See https://stonecutter.kikugie.dev/wiki/config/params
 stonecutter parameters {

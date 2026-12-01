@@ -35,10 +35,13 @@ stonecutter {
             "1.21.1",
             "1.21.11",
             "26.1",
-            "26.2"
-
+            "26.2",
+            "26.3",
 
             )
+        version(
+            "26.3"
+        )
         version(
             "26.2"
         )
@@ -58,7 +61,7 @@ stonecutter {
 
             "1.20.1"
         )
-        vcsVersion = "26.2"
+        vcsVersion = "26.3"
 
     }
 

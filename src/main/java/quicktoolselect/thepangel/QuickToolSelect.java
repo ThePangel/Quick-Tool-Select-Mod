@@ -35,8 +35,8 @@ public class QuickToolSelect implements ModInitializer {
                     .executes(context -> {
                         context.getSource().getClient().execute(() -> {
                             //? ~26.2 {
-                            context.getSource().getClient().setScreenAndShow(Config.createScreen(null));
-                            //?}
+                            /*context.getSource().getClient().setScreenAndShow(Config.createScreen(null));
+                            *///?}
                             //? <= 26.1 {
                             /*context.getSource().getClient().setScreen(quicktoolselect.thepangel.Config.createScreen(null));
                             *///?}
